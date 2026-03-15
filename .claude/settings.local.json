@@ -6,7 +6,9 @@
       "Bash(cd:*)",
       "mcp__neon__describe_table_schema",
       "mcp__neon__run_sql_transaction",
-      "Bash(git config:*)"
+      "Bash(git config:*)",
+      "Bash(cd D:/aiclaude/liftingdiarycourse && npx shadcn@latest add button calendar popover card --yes 2>&1)",
+      "Bash(cd D:/aiclaude/liftingdiarycourse && npm install date-fns 2>&1)"
     ]
   },
   "enableAllProjectMcpServers": true,

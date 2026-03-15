@@ -2,6 +2,15 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
+## ⚠️ CRITICAL RULE: Documentation First — NO EXCEPTIONS
+
+> **STOP. Before writing a single line of code, Claude Code MUST:**
+> 1. Read the `/docs` directory to find all relevant documentation files.
+> 2. Review applicable specs, patterns, and architectural decisions.
+> 3. Ensure all generated code aligns with what is documented there.
+
+**This rule applies to every code generation task — no exceptions.** Skipping this step and generating code without first consulting `/docs` is a violation of this project's workflow. If no relevant doc exists, note that explicitly before proceeding.
+
 ## Commands
 
 ```bash
